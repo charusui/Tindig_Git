@@ -1,0 +1,48 @@
+name: tindig
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_tts: ^4.2.5
+  google_fonts: ^8.0.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  uuid: ^4.5.2
+  tflite_flutter: ^0.12.1
+  image: ^4.7.2
+  image_picker: ^1.2.1
+  camera: ^0.11.3
+  google_generative_ai: ^0.4.7
+  speech_to_text: ^7.3.0
+  google_mlkit_object_detection: ^0.15.0
+  permission_handler: ^12.0.1
+  intl: ^0.20.2
+  open_file: ^3.5.11
+  path_provider: ^2.1.5
+  path: ^1.9.1
+  google_mlkit_image_labeling: ^0.14.1
+  google_mlkit_face_detection: ^0.13.2
+  flutter_dotenv: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/tindig.png
+    - assets/model.tflite
+    - assets/money.tflite
+    - assets/labels.txt
+    - assets/get_started_button.png
+    - .env

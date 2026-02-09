@@ -1,0 +1,11 @@
+0 1000 Peso Bill
+1 500 Peso Bill
+2 200 Peso Bill
+3 100 Peso Bill
+4 50 Peso Bill
+5 20 Peso Bill
+6 20 Peso Coin
+7 10 Peso Coin
+8 5 Peso Coin
+9 1 Peso Coin
+10 Nothing
